@@ -1,0 +1,1 @@
+Kite Platform Register Me / Sign Up - QA Doc
