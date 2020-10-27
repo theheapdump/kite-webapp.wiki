@@ -2,9 +2,9 @@
 
 First Iteration ->
 
-Let's have a basic sign up for integration.
+Let's have a basic sign up for integration. {no email validation UI / no Phone number validation UI}
 
-Similarly a basic login for integration.
+Similarly a basic login for integration. {email/phone number & password}
 
 Second Iteration ->
 
