@@ -1,9 +1,7 @@
 Anmol - 
 1. 5519/- | 26-10-2020
 2. 5000/- | 13.05.2020
-
-
-
+3. 5300/- | GCP post 1-year usage
 
 Bevan Amit - 
 1. 4500/- | 1-09-2020
@@ -15,3 +13,5 @@ Bevan Amit -
 7. 780/-  | 18.05.2020 -- chart-ink renewal
 8. 3780/- | 05.07.2020 -- chart-ink and kite
 
+Kshitij -
+1. 
