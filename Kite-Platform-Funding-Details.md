@@ -12,6 +12,6 @@ Bevan Amit -
 3000/- | 29.11.2019
 5000/- | 27.04.2020
 5000/- | 13.05.2020
-780/-  | 18.05.2020 -- chartink renewal
-3780/- | 05.07.2020-- chartink and kite
+780/-  | 18.05.2020 -- chart-ink renewal
+3780/- | 05.07.2020 -- chart-ink and kite
 
