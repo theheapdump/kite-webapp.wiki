@@ -4,7 +4,7 @@ Email-ID:
 Phone-number:
 Password:
 
-1). Register 
+1). **Register** 
 
 This should verify the customer's phone number and email_id. 
 Only once this is done, the customer should be able to do any action/use-case on the web-app.
@@ -17,7 +17,7 @@ If customer skips this -> the profile state will be false in the DB. -> He can o
 
 ************* PENDING : How should the profile information look like ?? Form Elements ??  ************************* 
 
-2). Sign In page ->
+2). **Sign In page** ->
 
 Email/Id or Phone Number:
 Password:
@@ -28,7 +28,7 @@ Sign in will do an authentication in the backend along with OTP on email/mobile 
 
 This cookie will be further used for any further authentication with the backend.
 
-3). Log out:
+3). **Log out**:
 
 This will inactivate the session and set the cookie max age to 0 and the cookie will be automatically thrown out of the browser.
 
@@ -37,7 +37,7 @@ Log out should redirect to a page like this
 https://drive.google.com/file/d/17sKTmkMChCjPWRqTMhm31cq9qxHQ3Y-e/view?usp=sharing
 
 
-Enabling Kite Developer API
+**Enabling Kite Developer API**
 1. Open https://developers.kite.trade/ and try using your email and password
 2. If step 1 does not work then click on Forgot Password and Use the temporary password sent by zerodha to your email to login
 3. Once logged in enter basic details that are asked 
@@ -52,7 +52,7 @@ Enabling Kite Developer API
 
 
 
-COMMENTS:
+**COMMENTS:**
 
 1. Added that we need OTP for login same OTP to the mobile number and email. 
 2. Steps for enabling the API have to be shared with the user (available above)
