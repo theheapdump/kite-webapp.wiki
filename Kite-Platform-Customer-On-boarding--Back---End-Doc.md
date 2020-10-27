@@ -2,6 +2,7 @@ UI needs to provide a form to onboard a customer.
 
 Email-ID:
 Phone-number:
+Password:
 
 1). Register 
 
