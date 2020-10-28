@@ -6,9 +6,8 @@ su password: Lobotus_2017
 
 Key File: https://drive.google.com/file/d/1YeljOHaAR3B-B94CvO911l7uEm8B5nBq/view?usp=sharing
 
-sample command to login: ssh -l administrator 13.235.80.186 -i mumbai-ubuntu.ppk
-
-
+## Usage ##
+ssh -l administrator 13.235.80.186 -i mumbai-ubuntu.ppk
 
 GCP Machine details as of 27th October 2020
 
@@ -18,4 +17,6 @@ no password - access only using key
 
 key file - https://drive.google.com/file/d/1cOozOe0ktuMrnqF__jcfBmk34JSgJirO/view?usp=sharing
 
-sample command: ssh -l Administrator 35.187.245.85 -i id_rsa
+## Usage ##
+
+ssh -l Administrator 35.187.245.85 -i id_rsa
