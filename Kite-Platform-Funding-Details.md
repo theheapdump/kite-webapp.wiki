@@ -12,6 +12,7 @@ Bevan Amit -
 6. 5000/- | 13.05.2020
 7. 780/-  | 18.05.2020 -- chart-ink renewal
 8. 3780/- | 05.07.2020 -- chart-ink and kite
+9. 500/-  | 27.10.2020 -- Alice Blue account opening
 
 Kshitij -
 1. 
