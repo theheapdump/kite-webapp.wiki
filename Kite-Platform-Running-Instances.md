@@ -22,4 +22,5 @@ key file - https://drive.google.com/file/d/1cOozOe0ktuMrnqF__jcfBmk34JSgJirO/vie
 ssh -l Administrator 35.187.245.85 -i id_rsa
 
 ######### ROOT ACCESS #########
+
 Administrator@jaisairam:~$ sudo su
