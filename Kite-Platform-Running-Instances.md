@@ -24,3 +24,7 @@ ssh -l Administrator 35.187.245.85 -i id_rsa
 ######### ROOT ACCESS #########
 
 Administrator@jaisairam:~$ sudo su
+
+###############################
+
+Ports open on GCP: {8080} {8585} {5555}
