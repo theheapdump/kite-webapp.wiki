@@ -27,4 +27,4 @@ Administrator@jaisairam:~$ sudo su
 
 ###############################
 
-Ports open on GCP: {8080} {8585} {5555}
+Ports open on GCP: All ports
