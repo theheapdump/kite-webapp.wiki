@@ -40,14 +40,14 @@ https://drive.google.com/file/d/17sKTmkMChCjPWRqTMhm31cq9qxHQ3Y-e/view?usp=shari
 **Enabling Kite Developer API**
 1. Open https://developers.kite.trade/ and try using your email and password
 2. If step 1 does not work then click on Forgot Password and Use the temporary password sent by zerodha to your email to login
-3. Once logged in enter basic details that are asked 
-4. Reset the password by providing old password and new password
-5. In the Above options click on 'My Apps'
-6. Then click on 'Create new app'
-7. Select Type: Connect (charges applicable Rs.2000/- per month by zerodha)
-8. Provide a Name for Your app, then provide the Zerodha Client ID
-9. The Redirect and Postback URL you need to take from us
-10. Once filled click on 'Create' button, the API options on your trading account are enabled now
+3. Once logged in enter basic details that are asked
+4. In the Above options click on 'My Apps'
+5. Then click on 'Create new app'
+6. Select Type: Connect (charges applicable Rs.2000/- per month by zerodha)
+7. Provide a Name for Your app, then provide the Zerodha Client ID
+8. The Redirect and Postback URL you need to take from us
+9. Once filled click on 'Create' button.
+10. Add the API Key and API Secret from zerodha that u have received.
 
 
 
