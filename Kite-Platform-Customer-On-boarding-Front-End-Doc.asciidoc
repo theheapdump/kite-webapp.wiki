@@ -24,8 +24,11 @@ URI : /ka/ui/v1/users/register
 
 RequestBody : {"email":"anmoldeep0123@gmail.com","phnum":"+919632538096","passwd":"hello","ref":"KA1234"}
 
-Response: 302 Redirect
+Response: 200 OK
 
 StatusCode
 
-302 REDIRECT to Location:https://35.187.245.85:8080//profile
+302 REDIRECT to Location:https://35.187.245.85:8080/profile
+
+October 29th, 2020
+-- PROFILE --
