@@ -33,3 +33,19 @@ StatusCode
 October 29th, 2020
 
 -- PROFILE --
+
+----------------------------------- MOM 29.10.2020
+Attendees: Amit, Kshitij
+
+Discussion notes:
+1. Sign-up page has to have a Confirm Password field - (input from Anmol)
+2. Any new registration to our portal will not happen without referral code and referral code will be Unique (needs to be handled in backend)
+3. Steps of entry for User
+   a. After registation the User logs in and will be redirected to Profile Settings Page
+   b. In this Page there will be 3 options in the left hand, 
+      i) Profile - In this Page the User will add his/her basic details
+     ii) Security - This is for changing password (or auth in future)
+    iii) Brokers - Zerodha, AliceBlue etc
+         -Further when the User click Zerodha, he/she will get details on how to configure Developer Options in Zerodha and will have a unique Redirect 
+          and Postback URL from Us to be added for Creating the App in Zerodha, and the User will be entering the API Key and API Secret in a respective 
+          text boxes provided.
