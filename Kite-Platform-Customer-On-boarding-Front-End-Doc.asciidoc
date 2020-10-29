@@ -1,14 +1,14 @@
-. First Iteration
+-- First Iteration
 
 - A basic signup for integration.
 - No email validation UI 
 - No Phone number validation UI
 - A basic login for integration
 
-. SecondIteration
+-- SecondIteration
 - Email validator & PhoneNumber validator based Onboarding
 
-. REST API For Login
+-- REST API For Login
 
 URI : /ka/ui/v1/users/login
 
@@ -16,4 +16,16 @@ RequestBody: {"username":"string","password":"string"}
 
 Response: {"redirectTo":null,"status":"SUCCESS","status_message":""}
 
-Status Codes: 200OK, SUCCESS.
+Status Codes: 200OK, SUCCESS
+
+-- REST API For RegisterMe
+
+URI : /ka/ui/v1/users/register
+
+RequestBody : {"email":"anmoldeep0123@gmail.com","phnum":"+919632538096","passwd":"hello","ref":"KA1234"}
+
+Response: 302 Redirect
+
+StatusCode
+
+302 REDIRECT to Location:https://35.187.245.85:8080//profile
