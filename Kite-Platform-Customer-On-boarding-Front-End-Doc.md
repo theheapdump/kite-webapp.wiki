@@ -19,7 +19,35 @@ Second Iteration ->
 Email validator + Phone Number validator { UI & Backend } based On boarding 
 
 -----------------------------------------------------------------------------------------------------------------------
+REST API For Login 
+/ka/ui/v1/users/login
+Request Body:
+{
+  username: "string",
+  password: "string"
+}
+Response:
+{
+   "redirectTo":null, 
+   "status":"SUCCESS",
+   "status_message":""
+}
+Status Code | Status | Message:
+200 OK | SUCCESS | 
 -----------------------------------------------------------------------------------------------------------------------
+REST API For Register Me 
+/ka/ui/v1/users/register
+Request Body:
+{
+    "email":"anmoldeep0123@gmail.com",
+    "phnum":"+919632538096",
+    "passwd":"hello",
+    "ref":"KA1234"
+}
+Response:
+302 Redirect
+Status Code | Status | Message:
+302 REDIRECT to Location: https://35.187.245.85:8080/#/profile
 -----------------------------------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------------------------------
