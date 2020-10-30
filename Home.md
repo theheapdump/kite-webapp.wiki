@@ -5,3 +5,9 @@ Welcome to the kite-web app wiki!
 Rate Limiting for NSE Top 10 Feature: (Kite supports the rate of 10 orders/second)
 
 FIRST ORDER (BUY / SELL) - 200 ms wait - PROFIT ORDER (SELL / BUY)
+
+NSE TOP 10  GAINER ----> 1st order -> 100 ms wait - 2nd order -> 100 ms wait -> so on
+
+NSE TOP 10  LOSER  ----> 1st order -> 100 ms wait - 2nd order -> 100 ms wait -> so on
+
+####################################################################################################
