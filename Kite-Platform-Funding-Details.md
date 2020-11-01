@@ -17,4 +17,4 @@ Bevan Amit -
 10. 5000/- | 01.11.2020 -- Amit loaded 5k to Anmol Account
 
 Kshitij -
-1. 
+1. 5000/- | 01.11.2020 -- Kshitij loaded 5k to Anmol Account
