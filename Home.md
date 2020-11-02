@@ -1,6 +1,9 @@
 Welcome to the kite-web app wiki!
 
 1. How to install MongoDB on Linux - https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+https://docs.mongodb.com/manual/tutorial/configure-ssl-clients/#mongo-shell-configuration-using-tls-options
+
+https://stackoverflow.com/questions/28106940/mongodb-and-nodejs-ssl-secure-connection/33926129
 
 Rate Limiting for NSE Top 10 Feature: (Kite supports the rate of 10 orders/second)
 
