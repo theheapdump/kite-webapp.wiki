@@ -14,3 +14,5 @@ NSE TOP 10  GAINER ----> 1st order -> 100 ms wait - 2nd order -> 100 ms wait -> 
 NSE TOP 10  LOSER  ----> 1st order -> 100 ms wait - 2nd order -> 100 ms wait -> so on
 
 ############################################################################
+
+https://madhuraoakblog.wordpress.com/2018/07/23/aes-encryption-in-javascript-and-decryption-in-java/
