@@ -16,3 +16,7 @@ NSE TOP 10  LOSER  ----> 1st order -> 100 ms wait - 2nd order -> 100 ms wait -> 
 ############################################################################
 
 https://madhuraoakblog.wordpress.com/2018/07/23/aes-encryption-in-javascript-and-decryption-in-java/
+
+iterationCount = 1000;
+  keySize = 128;
+  passphrase = 'a3y5cdef1897';
