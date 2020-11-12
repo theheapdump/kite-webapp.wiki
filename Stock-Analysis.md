@@ -20,3 +20,9 @@ sbi =
 
 
 ﻿(( funds * 100 ) / margin percentage ) / stock  Price﻿(( funds * 100 ) / margin percentage ) / stock  Price
+
+
+
+1. Fix double Pick of stocks
+2. Funds based on margin be picked
+3. Remove above 4k only if required
