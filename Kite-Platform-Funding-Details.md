@@ -4,6 +4,7 @@ Anmol -
 3. 5300/-  | GCP post 1-year usage
 4. 10300/- | 30.10.2020 - loaded to kite
 5. 86432/- | 10.11.2020 - loaded to kite
+6. 50000/- | 16.11.2020 - anmol withdrew 50k from account
 
 Bevan Amit - 
 1. 4500/- | 1-09-2020
