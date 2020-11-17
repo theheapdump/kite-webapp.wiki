@@ -17,6 +17,7 @@ Bevan Amit -
 8. 3780/- | 05.07.2020 -- chart-ink and kite
 9. 500/-  | 27.10.2020 -- Alice Blue account opening
 10. 5000/- | 01.11.2020 -- Amit loaded 5k to Anmol Account
+11. 5300/- | 17.11.2020 -- Amit loaded 5.3k to make the balance round 50k
 
 Kshitij -
 1. 5000/- | 01.11.2020 -- Kshitij loaded 5k to Anmol Account
