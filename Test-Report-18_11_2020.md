@@ -26,7 +26,7 @@ Issue #
 
 49 -> done 
 
-86 -> adee (backend) - FIXED
+86 -> adee (backend) - CLOSED
 
 5, 6 -> ambe {TODO} QA
 
