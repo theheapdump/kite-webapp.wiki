@@ -6,7 +6,7 @@ Issue #
 
 95  -> adee (backend)
 
-100 -> I feel we can allow users to have multiple sessions across browsers (chrome / firefox) ; that's how most apps work. (Not a BUG) ambe to comment - ambe commented
+100 -> I feel we can allow users to have multiple sessions across browsers (chrome / firefox) ; that's how most apps work. (Not a BUG) ambe to comment
 
 98 -> adee (backend)
 
@@ -20,14 +20,14 @@ Issue #
 
 92 -> backlog {will not fix now}
 
-91 ->  ambe to retest - ambe tested
+91 ->  ambe to retest
 
 65 -> 13 days old (ambe to retest) close this today
 
 49 -> done 
 
-86 -> adee (backend)
+86 -> adee (backend) - FIXED
 
-5, 6 -> ambe {TODO} QA - ambe ..6 is completed -> working on 5
+5, 6 -> ambe {TODO} QA
 
 51 -> 13 days old adee to fix - FIXED
