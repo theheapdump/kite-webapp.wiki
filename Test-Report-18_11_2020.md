@@ -8,7 +8,7 @@ Issue #
 
 100 -> I feel we can allow users to have multiple sessions across browsers (chrome / firefox) ; that's how most apps work. (Not a BUG) ambe to comment
 
-98 -> adee (backend)
+98 -> adee (backend) - ASSIGNED TO KKS (Fixed backend)
 
 64 -> kks  (13 days old) -> let's fix today
 
