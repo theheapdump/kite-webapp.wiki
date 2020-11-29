@@ -14,6 +14,34 @@ Response Body : {"redirectTo":null,"status":"SUCCESS","status_message":"Succesfu
 		--- Update Single Alert - [{name , loss% , profit% ,*** qty}]
 		--- Update multiple alerts - [{name , loss% , profit% ,*** qty}]
 
+PUT https://35.187.245.85:8080/tb/ui/v1/actions/cinkalert
+
+Request Body same as POST (add)
+
+Response Body : {
+    "redirectTo": null,
+    "status": "SUCCESS",
+    "status_message": "Succesfully updated 2 alerts.",
+    "response": {
+        "ca_cfg": [
+            {
+                "an": "adee_alert",
+                "pp": 1.3,
+                "lp": 1.4,
+                "qt": 100,
+                "act": false
+            },
+            {
+                "an": "adee_alert5",
+                "pp": 1.2,
+                "lp": 1.4,
+                "qt": 2,
+                "act": true
+            }
+        ]
+    }
+}
+
 		--- Delete single Alert [internal_id]
 		--- Delete multiple /all alerts [internal_id]
 
