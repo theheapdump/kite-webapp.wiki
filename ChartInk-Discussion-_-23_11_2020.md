@@ -5,6 +5,12 @@
 		--- Add 1 alert  - [{name , loss% , profit% ,*** qty , active/inactive }]
 		--- Add multiple alerts [ {name , loss% , profit%} , {}]
 
+https://35.187.245.85:8080/tb/ui/v1/actions/cinkalert
+
+Request Body : {"cink_cfg":[{"an":"adee_alert","pp":"1.3","lp":"1.4","qt":1,"act":false},{"an":"adee_alert2","pp":"1.2","lp":"1.4","qt":2,"act":true}]}
+
+Response Body : {"redirectTo":null,"status":"SUCCESS","status_message":"Succesfully Saved 2 alerts","response":{"ca_cfg":[{"an":"adee_alert2","pp":1.2,"lp":1.4,"qt":2,"act":true},{"an":"adee_alert","pp":1.3,"lp":1.4,"qt":1,"act":false}]}}
+
 		--- Update Single Alert - [{name , loss% , profit% ,*** qty}]
 		--- Update multiple alerts - [{name , loss% , profit% ,*** qty}]
 
