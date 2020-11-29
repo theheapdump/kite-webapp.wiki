@@ -5,7 +5,7 @@
 		--- Add 1 alert  - [{name , loss% , profit% ,*** qty , active/inactive }]
 		--- Add multiple alerts [ {name , loss% , profit%} , {}]
 
-https://35.187.245.85:8080/tb/ui/v1/actions/cinkalert
+POST https://35.187.245.85:8080/tb/ui/v1/actions/cinkalert
 
 Request Body : {"cink_cfg":[{"an":"adee_alert","pp":"1.3","lp":"1.4","qt":1,"act":false},{"an":"adee_alert2","pp":"1.2","lp":"1.4","qt":2,"act":true}]}
 
@@ -18,6 +18,10 @@ Response Body : {"redirectTo":null,"status":"SUCCESS","status_message":"Succesfu
 		--- Delete multiple /all alerts [internal_id]
 
 		--- GET ALL Alerts 
+
+GET https://35.187.245.85:8080/tb/ui/v1/actions/cinkalert
+
+Request Output :  {"redirectTo":null,"status":"SUCCESS","status_message":"Found 2 alerts for the customer","response":{"ca_cfg":[{"an":"adee_alert2","pp":1.2,"lp":1.4,"qt":2,"act":true},{"an":"adee_alert","pp":1.3,"lp":1.4,"qt":1,"act":false}]}}
 
 		--- Enable / Disable  one [{internal_id}] SWITCH
 		--- Enable / Disable  all [{internal_id}] SWITCH
