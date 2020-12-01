@@ -28,3 +28,11 @@ Administrator@jaisairam:~$ sudo su
 ###############################
 
 Ports open on GCP: All ports
+
+## Usage ##
+
+ssh -l Administrator 34.126.73.225 -i id_rsa
+
+Key not working for the instance
+
+Ports open on GCP: All ports
