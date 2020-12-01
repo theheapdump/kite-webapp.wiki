@@ -20,7 +20,7 @@
   ]
 }
 
-Java ---
+### Java ---
 JSONObject order= new JSONObject();
 order.put("average_price", "310.7");
 order.put("exchange", "NSE");
@@ -174,7 +174,7 @@ order.put("transaction_type", "BUY");
 	]
 }
 
-Java ---
+### Java ---
 JSONArray orders= new JSONArray();
 orders.put("account_id", "");
 orders.put("placed_by", "DA0017");
@@ -404,7 +404,7 @@ orders.put("cancelled_quantity", "0");
 	}
 }
 
-Java ---
+### Java ---
 
 JSONArray positions= new JSONArray();
 positions.put("tradingsymbol", "SBIN");
