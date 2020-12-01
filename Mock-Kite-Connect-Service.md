@@ -1,1 +1,1 @@
-@bevan
+https://github.com/anmoldeep0123/kite-webapp/wiki/Zerodha-Mock-response-data
