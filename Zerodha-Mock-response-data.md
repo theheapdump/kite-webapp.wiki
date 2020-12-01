@@ -20,6 +20,14 @@
   ]
 }
 
+### Order Response
+{
+    "status": "success",
+    "data": {
+      "order_id": "151220000000000"
+    }
+  }
+
 ## # Orders
 
 {
