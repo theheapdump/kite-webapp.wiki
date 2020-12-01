@@ -20,6 +20,22 @@
   ]
 }
 
+Java ---
+JSONObject order= new JSONObject();
+order.put("average_price", "310.7");
+order.put("exchange", "NSE");
+order.put("exchange_order_id", "1300000001887410");
+order.put("exchange_timestamp", "2017-12-29 12:02:05");
+order.put("instrument_token", "779521");
+order.put("order_id", "171229000724687");
+order.put("order_timestamp", "12:02:05");
+order.put("product", "CNC");
+order.put("quantity", "1");
+order.put("trade_id", "75894751");
+order.put("tradingsymbol", "SBIN");
+order.put("transaction_type", "BUY");
+
+
 ### Order Response
 {
     "status": "success",
@@ -27,6 +43,8 @@
       "order_id": "151220000000000"
     }
   }
+
+
 
 ## # Orders
 
@@ -155,6 +173,37 @@
 		}
 	]
 }
+
+Java ---
+JSONArray orders= new JSONArray();
+orders.put("account_id", "");
+orders.put("placed_by", "DA0017");
+orders.put("orders_id", "171228000850038");
+orders.put("exchange_orders_id", "211736200053802");
+orders.put("parent_orders_id", "");
+orders.put("status", "COMPLETE");
+orders.put("status_message", "");
+orders.put("orders_timestamp", "2017-12-28 11:39:14");
+orders.put("exchange_update_timestamp", "");
+orders.put("exchange_timestamp", "2017-12-28 11:39:14");
+orders.put("meta", {});
+orders.put("rejected_by", "");
+orders.put("variety", "regular");
+orders.put("exchange", "MCX");
+orders.put("tradingsymbol", "GOLDGUINEA17DECFUT");
+orders.put("instrument_token", "53505799");
+orders.put("orders_type", "LIMIT");
+orders.put("transaction_type", "SELL");
+orders.put("validity", "DAY");
+orders.put("product", "NRML");
+orders.put("quantity", "3");
+orders.put("disclosed_quantity", "0");
+orders.put("price", "23337");
+orders.put("trigger_price", "0");
+orders.put("average_price", "23337");
+orders.put("filled_quantity", "3");
+orders.put("pending_quantity", "0");
+orders.put("cancelled_quantity", "0");
 
 
 ## Positions
@@ -354,3 +403,36 @@
 		]
 	}
 }
+
+Java ---
+
+JSONArray positions= new JSONArray();
+positions.put("tradingsymbol", "SBIN");
+positions.put("exchange", "NSE");
+positions.put("instrument_token", "779521");
+positions.put("product", "CO");
+positions.put("quantity", "0");
+positions.put("overnight_quantity", "0");
+positions.put("multiplier", "1");
+positions.put("average_price", "0");
+positions.put("close_price", "0");
+positions.put("last_price", "308.4");
+positions.put("value", "-2");
+positions.put("pnl", "-2");
+positions.put("m2m", "-2");
+positions.put("unrealised", "-2");
+positions.put("realised", "0");
+positions.put("buy_quantity", "1");
+positions.put("buy_price", "311");
+positions.put("buy_value", "311");
+positions.put("buy_m2m", "311");
+positions.put("sell_quantity", "1");
+positions.put("sell_price", "309");
+positions.put("sell_value", "309");
+positions.put("sell_m2m", "309");
+positions.put("day_buy_quantity", "1");
+positions.put("day_buy_price", "311");
+positions.put("day_buy_value", "311");
+positions.put("day_sell_quantity", "1");
+positions.put("day_sell_price", "309");
+positions.put("day_sell_value", "309");
