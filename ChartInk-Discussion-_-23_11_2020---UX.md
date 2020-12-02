@@ -38,7 +38,7 @@ _**Notable Features:**_
 
     ->  Type - Buy / Sell
 
-    ->  Profit & Loss %age - {Amit to comment}
+    ->  Profit & Loss %age - {with 0.05 increase / decrease}
 
     ->  Status should be a switch Green / Red - Green is enabled; Red is disabled 
 
