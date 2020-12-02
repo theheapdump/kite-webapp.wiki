@@ -10,7 +10,7 @@ _**Notable Features:**_
 
 3. White Background
 
-(b) For Content / TradeBull - Alerts Actual UX Refer Image:
+(b) For Content / TradeBull - Alerts Actual UX Refer Image: 
 
 https://drive.google.com/file/d/1oZBw4FDYZ02nTlWzTStx_z0ZcEW8-5UM/view?usp=sharing
 
@@ -76,4 +76,4 @@ e.g. 2 https://drive.google.com/file/d/1mkIy-SCRl0FUg1yaxoziro2JaVeg4ZFC/view?us
 
             -> Save should send a backend API call for add/update respectively.
 
-    ->  Every column should have a feature to sort on that column in the future as per the availability. As of today, sort should be provided on alert name and Type.
+    ->  Every column should have a feature to sort on that column in the future as per the availability. As of today, sort should be provided on alert name and Type. 
