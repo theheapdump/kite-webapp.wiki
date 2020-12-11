@@ -28,4 +28,6 @@ Flow 2###
 Google Pay: https://developers.google.com/pay/india/api/web/intro
 Amazon Pay: https://developer.amazon.com/docs/amazon-pay/intro.html
 
+Razor Pay(maybe paid one):https://razorpay.com/docs/ 
+
 just a query i checked in quora: https://www.quora.com/How-can-I-integrate-UPI-into-my-website-application
