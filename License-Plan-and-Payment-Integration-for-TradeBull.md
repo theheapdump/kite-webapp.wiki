@@ -1,4 +1,4 @@
-## As  discussed the flows for license buy/upgrade are as below
+### As  discussed the flows for license buy/upgrade are as below
 ### Flow 1
 1. User comes to the Home Page
 2. User clicks on "Try for Free"
