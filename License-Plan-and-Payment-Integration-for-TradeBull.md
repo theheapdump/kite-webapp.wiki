@@ -11,7 +11,7 @@
         c) Half-Yearly Subscription
      Once he clicks on Any of the Option then there he will be selecting the Payment Option he wants to Go For and then From there he is Navigated to Register Page, Once he Registers he will be continuing with the Payment details that he has selected
 
-Flow 2### 
+### Flow 2
 1. User is already registered with TradeBull
 2. He is logged in
    a) In the Notification he will have the link to Upgrade where it shows few days left for Free tier to Get Over
