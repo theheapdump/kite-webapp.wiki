@@ -3,17 +3,19 @@ https://antplus.aliceblueonline.com/#introduction
 
 Manual Login link: https://ant.aliceblueonline.com/
 ID: 147758
-Pass: Random@15
+Pass: Random@16
 
 security questions: 
 
-daughter name: yuktha
+father birth month : feb
 
-grandmother name: ambubai
+daughter birth place: hubli
 
-year: 2010
+spouse email provider: gmail
 
-place: hubli
+name of college: christ
+
+first life insurace provider: hdfc
 
 
 API's to implement for Alice Blue
