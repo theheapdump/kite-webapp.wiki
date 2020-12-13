@@ -160,7 +160,51 @@ Request Output :  {"redirectTo":null,"status":"SUCCESS","status_message":"Found 
 
 https://docs.google.com/presentation/d/1gGAw5P8Z8Gjh5dGgePdaZHegHrlIMS7t/edit#slide=id.p3
 
+----------------------------------------------------------------------------------------------
 
+############################# NEW REST API - 13/12/2020 ##########################
+
+new REST API to get WebHook URI 
+
+GET https://35.187.245.85:8080/tb/ui/v1/actions/cinkalert?webhook=true
+Response 
+
+{
+	"redirectTo": null,
+	"status": "SUCCESS",
+	"status_message": "WebHOOK URL is generated succesfully.",
+	"response": {
+		"wu": "https://35.187.245.85:8080/tb/ui/v1/cink/XA1346/run"
+	}
+}
+
+Response  of run / execute command 
+
+{
+	"redirectTo": null,
+	"status": "SUCCESS",
+	"status_message": "Successfully Executed alert",
+	"response": {
+		"altId": "aBHnyb299145078bDhPBC"
+	}
+}
+
+
+New REST API to get execution status for this execution
+
+GET https://35.187.245.85:8080/tb/ui/v1/actions/cinkalert?altrunid=aBHnyb299145078bDhPBC
+
+Response
+
+
+{
+	"redirectTo": null,
+	"status": "SUCCESS",
+	"status_message": "400 - Exception occured in KiteOperations : placeOrder | MIS (intraday) are blocked as the markets are not open for trading today. Try placing an AMO order.",
+	"response": null
+}
+
+############################# NEW REST API - 13/12/2020 ##########################
 
 
 
