@@ -3,19 +3,9 @@ https://antplus.aliceblueonline.com/#introduction
 
 Manual Login link: https://ant.aliceblueonline.com/
 ID: 147758
-Pass: Random@16
+Pass: Random@17
 
-security questions: 
-
-father birth month : feb
-
-daughter birth place: hubli
-
-spouse email provider: gmail
-
-name of college: christ
-
-first life insurace provider: hdfc
+All security questions answers: tb
 
 
 API's to implement for Alice Blue
