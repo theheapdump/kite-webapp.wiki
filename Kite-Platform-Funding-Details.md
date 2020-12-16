@@ -5,6 +5,7 @@ Anmol -
 4. 10300/- | 30.10.2020 - loaded to kite
 5. 86432/- | 10.11.2020 - loaded to kite
 6. 50000/- | 16.11.2020 - anmol withdrew 50k from account
+7.         | 15.12.2020 - Anmol bought tradebullz.in domain
 
 Bevan Amit - 
 1. 4500/- | 1-09-2020
@@ -18,6 +19,7 @@ Bevan Amit -
 9. 500/-  | 27.10.2020 -- Alice Blue account opening
 10. 5000/- | 01.11.2020 -- Amit loaded 5k to Anmol Account
 11. 5300/- | 17.11.2020 -- Amit loaded 5.3k to make the balance round 50k
+12. 825/- | 17.12.2020 -- Amit bought SSL certificate from GoDaddy.com for tradebullz.in
 
 Kshitij -
 1. 5000/- | 01.11.2020 -- Kshitij loaded 5k to Anmol Account
