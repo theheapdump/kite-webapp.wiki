@@ -16,6 +16,7 @@ https://antplus.aliceblueonline.com/#place-bracket-order
 
 https://antplus.aliceblueonline.com/#cancel-order
 
+
 need to check what all is required from here: https://antplus.aliceblueonline.com/#feeds-api
 Python Lib: https://github.com/krishnavelu/alice_blue
 
@@ -33,3 +34,13 @@ Access Token URL : https://ant.aliceblueonline.com/oauth2/token
 Currently you can refer this link : http://antplus.aliceblueonline.com/#introduction
 
 API's can be updated in future
+
+
+##Creating AliceBlue app for redirecting
+----------------------------------------
+http://develop-api.aliceblueonline.com/dashboard
+App ID -  bUDBN54uXR,  uzxVSHxq9p
+App Name - tradebullz
+App Secret - V1G3MtBukDDhG2kuF6vaIyDEfDmcp6j9HJuABqCzV1j3TokCVBZTIHCV2IgbDDS9,   fozNza1LB6xFQE2wklLkTGbuTnP33lcZbOqVJHQ1dyiC8JAGcnR7q5pbvcWl4401 
+Redirect URIs - https://tradebullz.in:61987/tb/ui/v1/kdev/147758/get
+Postback URI's - https://tradebullz.in:61987/tb/ui/v1/kdev/147758/back
