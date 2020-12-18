@@ -39,8 +39,8 @@ API's can be updated in future
 ##Creating AliceBlue app for redirecting
 ----------------------------------------
 http://develop-api.aliceblueonline.com/dashboard
-App ID -  bUDBN54uXR,  uzxVSHxq9p
-App Name - tradebullz
-App Secret - V1G3MtBukDDhG2kuF6vaIyDEfDmcp6j9HJuABqCzV1j3TokCVBZTIHCV2IgbDDS9,   fozNza1LB6xFQE2wklLkTGbuTnP33lcZbOqVJHQ1dyiC8JAGcnR7q5pbvcWl4401 
+App ID -  jshusT01yf
+App Name - tb
+App Secret - PHxYNcaTlcRmgQgbXWBpEiOVUbE1RnAhbfeSQmakeXnwKKJkdi4Itd0AW2CYeIpf
 Redirect URIs - https://tradebullz.in:61987/tb/ui/v1/kdev/147758/get
 Postback URI's - https://tradebullz.in:61987/tb/ui/v1/kdev/147758/back
