@@ -5,7 +5,7 @@ Manual Login link: https://ant.aliceblueonline.com/
 ID: 147758
 Pass: Random@17
 
-All security questions answers: tb
+All security questions answers: a
 
 
 API's to implement for Alice Blue
@@ -44,3 +44,18 @@ App Name - tb
 App Secret - PHxYNcaTlcRmgQgbXWBpEiOVUbE1RnAhbfeSQmakeXnwKKJkdi4Itd0AW2CYeIpf
 Redirect URIs - https://tradebullz.in:61987/tb/ui/v1/kdev/147758/get
 Postback URI's - https://tradebullz.in:61987/tb/ui/v1/kdev/147758/back
+
+
+------------------------------------------------------------------
+
+from src.apitests.tempandee.aliceblue import *
+
+if __name__ == '__main__':
+    username = "147758"
+    password = "Random@17"
+    secret = "fozNza1LB6xFQE2wklLkTGbuTnP33lcZbOqVJHQ1dyiC8JAGcnR7q5pbvcWl4401"
+    appid = "jshusT01yf"
+    # "P4P33HSCO57H37XA3FXOGPS86VOLU27OGCQ2I5CFCT8S8T5RN239YJZALQ6H2HSV"
+    access_token = AliceBlue.login_and_get_access_token(username=username, password=password, twoFA='a',
+                                                        api_secret=secret, app_id=appid)
+    print(access_token)
