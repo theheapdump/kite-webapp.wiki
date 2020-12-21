@@ -3,7 +3,7 @@ https://antplus.aliceblueonline.com/#introduction
 
 Manual Login link: https://ant.aliceblueonline.com/
 ID: 147758
-Pass: Random@17
+Pass: adeeambekks123456789
 
 All security questions answers: a
 
