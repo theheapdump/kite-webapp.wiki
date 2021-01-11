@@ -20,6 +20,9 @@ Bevan Amit -
 10. 5000/- | 01.11.2020 -- Amit loaded 5k to Anmol Account
 11. 5300/- | 17.11.2020 -- Amit loaded 5.3k to make the balance round 50k
 12. 825/- | 17.12.2020 -- Amit bought SSL certificate from GoDaddy.com for tradebullz.in
+13. 5000/- | 11.01.2021 -- Amit transferred back 5000 to KKS as he left the team
 
+
+--------------------------NOT VALID-----------------------
 Kshitij -
 1. 5000/- | 01.11.2020 -- Kshitij loaded 5k to Anmol Account
