@@ -6,6 +6,7 @@ Anmol -
 5. 86432/- | 10.11.2020 - loaded to kite
 6. 50000/- | 16.11.2020 - anmol withdrew 50k from account
 7.         | 15.12.2020 - Anmol bought tradebullz.in domain
+8. 5000/-  |            - Anmol trasnferred Amit to add to aliceblue account
 
 Bevan Amit - 
 1. 4500/- | 1-09-2020
