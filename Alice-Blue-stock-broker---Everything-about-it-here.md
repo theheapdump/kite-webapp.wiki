@@ -59,3 +59,22 @@ if __name__ == '__main__':
     access_token = AliceBlue.login_and_get_access_token(username=username, password=password, twoFA='a',
                                                         api_secret=secret, app_id=appid)
     print(access_token)
+
+
+-------------------------------------------------------------------
+
+## Getting API key for Alice Blue account
+
+Drop email to: manohar@aliceblueindia.com
+
+Dear  team, 
+                      kindly find the client id below
+      I am __________________ , i have an account with AliceBlue and my account Id is _______, I would like the API service on my account to be enabled.
+
+Kindly enable the service and share the details
+
+Thanks
+_______
+
+
+**Note**: Another pre-requisite being that all the 2FA answers should be "a" for the API service to work without issues.
