@@ -4,7 +4,7 @@
 3. Cancel Order
 
 
-
+Cred for Paytm: My number / ambhiaa123
 
 ## Testing (Staging) API Details
 1. Test Merchant ID -- GBirNP37444491590756
