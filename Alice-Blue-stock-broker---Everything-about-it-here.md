@@ -65,6 +65,8 @@ if __name__ == '__main__':
 
 ## Getting API key for Alice Blue account
 
+### refer: https://aliceblueonline.com/support/api/how-do-i-sign-up-for-aliceblue-api/
+
 Drop email to: manohar@aliceblueindia.com
 
 Dear  team, 
