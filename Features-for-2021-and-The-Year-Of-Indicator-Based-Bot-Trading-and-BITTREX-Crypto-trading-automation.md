@@ -16,8 +16,8 @@ Revive BITANDEE Project after launch of tradebullz.in
 
 
 
-As a user i would
-Want to see alert 
-Want to see how many times the alert is triggered
-want to see the stocks triggered for every alert
-want to know which alert is doing good and which is not
+As a user I would
+1. Want to see alert 
+2. Want to see how many times the alert is triggered
+3. want to see the stocks triggered for every alert
+4. want to know which alert is doing good and which is not
