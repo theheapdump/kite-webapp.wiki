@@ -52,7 +52,7 @@ from src.apitests.tempandee.aliceblue import *
 
 if __name__ == '__main__':
     username = "147758"
-    password = "Random@17"
+    password = "Random@18"
     secret = "fozNza1LB6xFQE2wklLkTGbuTnP33lcZbOqVJHQ1dyiC8JAGcnR7q5pbvcWl4401"
     appid = "jshusT01yf"
     # "P4P33HSCO57H37XA3FXOGPS86VOLU27OGCQ2I5CFCT8S8T5RN239YJZALQ6H2HSV"
