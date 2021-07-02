@@ -22,7 +22,7 @@ Bevan Amit -
 11. 5300/- | 17.11.2020 -- Amit loaded 5.3k to make the balance round 50k
 12. 825/- | 17.12.2020 -- Amit bought SSL certificate from GoDaddy.com for tradebullz.in
 13. 5000/- | 11.01.2021 -- Amit transferred back 5000 to KKS as he left the team
-14. 2051/- | 02.07.2021 -- GCP machine first bill
+14. 2053/- | 02.07.2021 -- GCP machine first bill
 
 
 --------------------------NOT VALID-----------------------
